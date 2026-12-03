@@ -1,0 +1,214 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   Design tokens — Razorpay-inspired, clean fintech-grade palette.
+   Light mode is the primary theme; `.dark` carries dark-mode tokens.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --background: #ffffff;
+  --surface: #f4f7fe;
+  --elevated: #ffffff;
+
+  /* Brand */
+  --brand: #2f6fed;
+  --brand-dark: #1e4fb8;
+  --brand-soft: #eef3fe;
+  --accent: #6c5ce7;
+
+  /* Text */
+  --text-primary: #12233f; /* deep navy, not pure black */
+  --text-secondary: #5a6b85;
+  --text-muted: #8a94a6;
+
+  /* Lines */
+  --border: #e4eaf2;
+  --border-strong: #c9d5e5;
+
+  /* Status */
+  --success: #0bb07b;
+  --warning: #f5a623;
+  --danger: #e5484d;
+
+  /* Chrome */
+  --navy: #0e1e38;
+  --focus-ring: rgba(47, 111, 237, 0.45);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Shadows — soft, layered, premium */
+  --shadow-card: 0 4px 24px rgba(18, 35, 63, 0.06);
+  --shadow-elevated: 0 12px 40px rgba(47, 111, 237, 0.12);
+  --shadow-button-hover: 0 8px 24px rgba(47, 111, 237, 0.28);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --background: #0b1220;
+  --surface: #111b30;
+  --elevated: #16213b;
+
+  --brand: #528ff0;
+  --brand-dark: #2f6fed;
+  --brand-soft: #16294e;
+  --accent: #8b7cf0;
+
+  --text-primary: #f1f5fb;
+  --text-secondary: #a9b6cb;
+  --text-muted: #7a88a1;
+
+  --border: #24334f;
+  --border-strong: #324566;
+
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #f87171;
+
+  --navy: #080e1a;
+  --focus-ring: rgba(82, 143, 240, 0.55);
+
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --shadow-elevated: 0 12px 40px rgba(0, 0, 0, 0.45);
+  --shadow-button-hover: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display;
+    color: var(--text-primary);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Visible, branded keyboard focus rings everywhere */
+  :focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background-color: var(--brand-soft);
+    color: var(--brand-dark);
+  }
+
+  /* Respect reduced-motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* ==========================================================================
+   Utilities
+   ========================================================================== */
+
+@layer utilities {
+  /* Blue gradient for key phrases, CTAs, accents */
+  .text-gradient {
+    background: linear-gradient(135deg, #2f6fed, #6c5ce7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .bg-brand-gradient {
+    background-image: linear-gradient(135deg, #2f6fed, #6c5ce7);
+  }
+
+  /* Tabular numerals for stats */
+  .nums-tabular {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+  }
+
+  /* Glassy sticky navbar surface */
+  .glass {
+    background-color: color-mix(in srgb, var(--background) 80%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  /* Fluid section container */
+  .container-page {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: clamp(1.5rem, 1rem + 2vw, 3rem); /* 24–48px gutters */
+  }
+
+  /* Skip link */
+  .skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -100%;
+    z-index: 100;
+    border-radius: var(--radius-md);
+    background-color: var(--brand);
+    color: #fff;
+    padding: 0.75rem 1.25rem;
+    transition: top 200ms ease;
+  }
+
+  .skip-link:focus-visible {
+    top: 1rem;
+  }
+}
+
+/* Logo marquee pauses on hover */
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Footer is always navy */
+.footer-navy {
+  background-color: var(--navy);
+}
