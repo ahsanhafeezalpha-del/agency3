@@ -36,7 +36,6 @@ export default function ServicesPage() {
           {services.map((service, i) => {
             const Icon = service.icon;
             const flip = i % 2 === 1;
-            const anchor = service.title.toLowerCase().replace(/[^a-z]+/g, "-");
             return (
               <section key={service.slug} id={service.slug} aria-labelledby={`svc-${service.slug}`} className="scroll-mt-24">
                 <Reveal className="grid items-center gap-10 lg:grid-cols-2">
