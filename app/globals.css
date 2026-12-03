@@ -31,7 +31,7 @@
   --border-strong: #c9d5e5;
 
   /* Status */
-  --success: #0bb07b;
+  --success: #0bb07b;`n  --success-soft: rgba(11, 176, 123, 0.12);
   --warning: #f5a623;
   --danger: #e5484d;
 
@@ -73,7 +73,7 @@
   --border: #24334f;
   --border-strong: #324566;
 
-  --success: #34d399;
+  --success: #34d399;`n  --success-soft: rgba(52, 211, 153, 0.14);
   --warning: #fbbf24;
   --danger: #f87171;
 

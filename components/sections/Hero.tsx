@@ -72,9 +72,9 @@ export function Hero() {
               {/* window chrome */}
               <div className="flex items-center justify-between border-b border-border pb-4">
                 <div className="flex items-center gap-1.5" aria-hidden="true">
-                  <span className="h-2.5 w-2.5 rounded-full bg-danger/80" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-warning/80" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-success/80" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-danger" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-warning" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-success" />
                 </div>
                 <span className="rounded-pill border border-border bg-background px-3 py-1 text-xs font-medium text-text-muted">
                   app.agencyfour.example/dashboard

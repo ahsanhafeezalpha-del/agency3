@@ -12,9 +12,9 @@ export interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {
 
 export function Badge({ className, tone = "brand", children, ...props }: BadgeProps) {
   const tones = {
-    brand: "bg-brand-soft text-brand-dark border border-brand/10",
+    brand: "bg-brand-soft text-brand-dark border border-brand-soft",
     surface: "bg-surface text-text-secondary border border-border",
-    success: "bg-success/10 text-success border border-success/20",
+    success: "bg-success-soft text-success border border-success-soft",
     neutral: "bg-background text-text-secondary border border-border",
   } as const;
 

@@ -37,7 +37,7 @@ const config: Config = {
           soft: "var(--brand-soft)",
         },
         accent: "var(--accent)",
-        success: "var(--success)",
+        success: "var(--success)",`n        "success-soft": "var(--success-soft)",
         warning: "var(--warning)",
         danger: "var(--danger)",
         navy: "var(--navy)",

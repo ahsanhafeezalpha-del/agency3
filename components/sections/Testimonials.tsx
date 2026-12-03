@@ -29,7 +29,7 @@ export function Testimonials() {
           {testimonials.map((t) => (
             <RevealChild key={t.name}>
               <Card className="flex h-full flex-col p-7" interactive={false}>
-                <Quote className="h-7 w-7 text-brand/40" aria-hidden="true" />
+                <Quote className="h-7 w-7 text-brand-soft" aria-hidden="true" />
                 <blockquote className="mt-4 flex-1 text-base leading-relaxed text-text-primary">
                   <p>“{t.quote}”</p>
                 </blockquote>

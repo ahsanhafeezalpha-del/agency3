@@ -28,13 +28,13 @@ export function Process() {
           {/* connecting line (desktop) */}
           <div
             aria-hidden="true"
-            className="absolute left-[12.5%] right-[12.5%] top-7 hidden h-px bg-gradient-to-r from-transparent via-brand/40 to-transparent lg:block"
+            className="absolute left-[12.5%] right-[12.5%] top-7 hidden h-px bg-gradient-to-r from-transparent via-border-strong to-transparent lg:block"
           />
 
           {processSteps.map((step) => (
             <RevealChild key={step.step}>
-              <div className="relative rounded-xl border border-border bg-background p-6 shadow-card transition-[transform,box-shadow,border-color] duration-300 ease-out-quart hover:-translate-y-1 hover:border-brand/50 hover:shadow-elevated">
-                <span className="nums-tabular inline-flex h-14 w-14 items-center justify-center rounded-full border border-brand/20 bg-brand-soft font-display text-lg font-bold text-brand">
+              <div className="relative rounded-xl border border-border bg-background p-6 shadow-card transition-[transform,box-shadow,border-color] duration-300 ease-out-quart hover:-translate-y-1 hover:border-brand hover:shadow-elevated">
+                <span className="nums-tabular inline-flex h-14 w-14 items-center justify-center rounded-full border border-brand-soft bg-brand-soft font-display text-lg font-bold text-brand">
                   {step.step}
                 </span>
                 <h3 className="mt-5 text-h4 font-display font-semibold">{step.title}</h3>

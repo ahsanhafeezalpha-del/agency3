@@ -21,7 +21,7 @@ export const Card = React.forwardRef<HTMLDivElement, CardProps>(function Card(
         "rounded-xl border border-border bg-elevated shadow-card",
         "transition-[transform,box-shadow,border-color] duration-300 ease-out-quart",
         interactive &&
-          "hover:-translate-y-1 hover:border-brand/50 hover:shadow-elevated motion-reduce:hover:translate-y-0",
+          "hover:-translate-y-1 hover:border-brand hover:shadow-elevated motion-reduce:hover:translate-y-0",
         className
       )}
       {...props}
