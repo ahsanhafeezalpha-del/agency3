@@ -82,7 +82,7 @@ const config: Config = {
         focus: "0 0 0 3px var(--focus-ring)",
       },
       backgroundImage: {
-        "brand-gradient": "linear-gradient(135deg, #2F6FED, #6C5CE7)",
+        "brand-gradient": "var(--brand-gradient)",
         "brand-mesh":
           "radial-gradient(at 18% 18%, rgba(47,111,237,0.18) 0px, transparent 50%), radial-gradient(at 82% 12%, rgba(108,92,231,0.16) 0px, transparent 50%), radial-gradient(at 60% 90%, rgba(47,111,237,0.10) 0px, transparent 50%)",
       },

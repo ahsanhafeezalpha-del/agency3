@@ -19,8 +19,6 @@ export interface RevealProps {
   y?: number;
   duration?: number;
   className?: string;
-  /** Wrapper element. */
-  as?: keyof React.JSX.IntrinsicElements;
   /** Animate children in stagger (use on a container with <RevealChild>). */
   stagger?: boolean;
   staggerChildren?: number;
@@ -47,7 +45,6 @@ export function Reveal({
   y = 16,
   duration = 0.45,
   className,
-  as: _as,
   stagger = false,
   staggerChildren = 0.07,
   once = true,
