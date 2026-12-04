@@ -11,7 +11,7 @@ import { caseStudies } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Selected case studies from diggittale: brand rebuilds, Next.js web apps, headless commerce and growth systems with measurable results.",
+    "Selected case studies from diggitale: brand rebuilds, Next.js web apps, headless commerce and growth systems with measurable results.",
   alternates: { canonical: "/work" },
 };
 

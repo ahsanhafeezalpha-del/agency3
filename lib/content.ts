@@ -287,7 +287,7 @@ export interface Testimonial {
 export const testimonials: Testimonial[] = [
   {
     quote:
-      "diggittale rebuilt our brand and site in ten weeks, and sign-ups doubled in a quarter. The craft is fintech-grade — everything feels deliberate.",
+      "diggitale rebuilt our brand and site in ten weeks, and sign-ups doubled in a quarter. The craft is fintech-grade — everything feels deliberate.",
     name: "Priya Anand",
     role: "CEO",
     company: "Northwind Bank",

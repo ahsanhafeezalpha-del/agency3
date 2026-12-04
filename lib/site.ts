@@ -4,12 +4,12 @@
  */
 
 export const siteConfig = {
-  name: "diggittale",
+  name: "diggitale",
   tagline: "Digital agency crafting premium web, brand & growth systems",
   description:
-    "diggittale is a premium digital agency. We design and engineer high-performance websites, brands and growth systems for ambitious companies — built to earn trust, convert demand and scale.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://diggittale.example",
-  email: "hello@diggittale.example",
+    "diggitale is a premium digital agency. We design and engineer high-performance websites, brands and growth systems for ambitious companies — built to earn trust, convert demand and scale.",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://diggitale.example",
+  email: "hello@diggitale.example",
   phone: "+1 (415) 555-0148",
   address: {
     street: "350 Mission Street, Suite 900",

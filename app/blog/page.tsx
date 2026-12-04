@@ -11,7 +11,7 @@ import { blogPosts } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Design systems, technical SEO, Next.js engineering, conversion optimization and brand — practical insight from the diggittale team.",
+    "Design systems, technical SEO, Next.js engineering, conversion optimization and brand — practical insight from the diggitale team.",
   alternates: { canonical: "/blog" },
 };
 

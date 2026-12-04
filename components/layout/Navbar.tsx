@@ -73,7 +73,7 @@ export function Navbar() {
             </svg>
           </span>
           <span className="font-display text-lg font-bold tracking-tight text-text-primary">
-            Agency<span className="text-brand">Four</span>
+            diggitale
           </span>
         </Link>
 

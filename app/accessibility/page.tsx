@@ -3,7 +3,7 @@ import { LegalPage } from "@/components/layout/LegalPage";
 
 export const metadata: Metadata = {
   title: "Accessibility",
-  description: "diggittale's commitment to an accessible website.",
+  description: "diggitale's commitment to an accessible website.",
   alternates: { canonical: "/accessibility" },
 };
 
@@ -11,7 +11,7 @@ export default function AccessibilityPage() {
   return (
     <LegalPage title="Accessibility" updated="December 4, 2026">
       <p>
-        diggittale is committed to making our website usable by everyone. We aim to conform to WCAG
+        diggitale is committed to making our website usable by everyone. We aim to conform to WCAG
         2.2 Level AA: semantic HTML, keyboard access, visible focus, sufficient contrast, text
         alternatives, and respect for reduced-motion preferences.
       </p>
