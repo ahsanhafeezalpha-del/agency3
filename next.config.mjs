@@ -4,6 +4,9 @@ const nextConfig = {
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],
+    remotePatterns: [
+      { protocol: "https", hostname: "res.cloudinary.com", pathname: "/**" },
+    ],
     // Local SVG mockups/logos are authored in-repo and trusted.
     dangerouslyAllowSVG: true,
     contentDispositionType: "attachment",
