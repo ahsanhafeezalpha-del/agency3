@@ -1,0 +1,6 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='160' height='48' viewBox='0 0 160 48' role='img' aria-label='Orbit'>
+  <g fill='#8A94A6'>
+    <rect x='2' y='12' width='24' height='24' rx='6' opacity='0.9'/>
+    <text x='34' y='30' font-family='system-ui,-apple-system,sans-serif' font-size='18' font-weight='700' letter-spacing='-0.3'>Orbit</text>
+  </g>
+</svg>
