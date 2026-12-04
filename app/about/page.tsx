@@ -14,7 +14,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "AgencyFour is a premium digital agency blending design craft and production-grade engineering. We build brands and digital products that earn trust and measurable results.",
+    "diggittale is a premium digital agency blending design craft and production-grade engineering. We build brands and digital products that earn trust and measurable results.",
   alternates: { canonical: "/about" },
 };
 

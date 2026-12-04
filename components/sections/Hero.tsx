@@ -43,7 +43,7 @@ export function Hero() {
 
           <Reveal delay={0.16}>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-text-secondary md:text-xl">
-              AgencyFour is a creative and engineering studio. We ship fast, accessible,
+              diggittale is a creative and engineering studio. We ship fast, accessible,
               conversion-optimized websites, brands and growth systems — with fintech-grade craft.
             </p>
           </Reveal>
@@ -77,7 +77,7 @@ export function Hero() {
                   <span className="h-2.5 w-2.5 rounded-full bg-success" />
                 </div>
                 <span className="rounded-pill border border-border bg-background px-3 py-1 text-xs font-medium text-text-muted">
-                  app.agencyfour.example/dashboard
+                  app.diggittale.example/dashboard
                 </span>
                 <span className="text-xs font-medium text-success">● Live</span>
               </div>

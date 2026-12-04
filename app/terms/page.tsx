@@ -3,7 +3,7 @@ import { LegalPage } from "@/components/layout/LegalPage";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
-  description: "Terms governing use of the AgencyFour website and services.",
+  description: "Terms governing use of the diggittale website and services.",
   alternates: { canonical: "/terms" },
 };
 
@@ -11,7 +11,7 @@ export default function TermsPage() {
   return (
     <LegalPage title="Terms of Service" updated="December 4, 2026">
       <p>
-        By accessing or using the AgencyFour website and services, you agree to these Terms of
+        By accessing or using the diggittale website and services, you agree to these Terms of
         Service. If you do not agree, please do not use the site.
       </p>
       <h2>Use of the site</h2>
@@ -26,7 +26,7 @@ export default function TermsPage() {
       </p>
       <h2>Intellectual property</h2>
       <p>
-        Site content, branding, and code are owned by AgencyFour or its licensors. Nothing on this
+        Site content, branding, and code are owned by diggittale or its licensors. Nothing on this
         site grants you a license except as expressly stated. Where a project contract provides
         otherwise, that contract governs deliverables.
       </p>
@@ -37,7 +37,7 @@ export default function TermsPage() {
       </p>
       <h2>Limitation of liability</h2>
       <p>
-        To the maximum extent permitted by law, AgencyFour is not liable for indirect, incidental,
+        To the maximum extent permitted by law, diggittale is not liable for indirect, incidental,
         or consequential damages arising from use of the site.
       </p>
       <h2>Changes</h2>

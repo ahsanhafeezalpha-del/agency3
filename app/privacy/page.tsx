@@ -3,7 +3,7 @@ import { LegalPage } from "@/components/layout/LegalPage";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "How AgencyFour collects, uses, stores and protects your personal information.",
+  description: "How diggittale collects, uses, stores and protects your personal information.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -11,7 +11,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage title="Privacy Policy" updated="December 4, 2026">
       <p>
-        AgencyFour ("we", "us", "our") respects your privacy. This policy explains what personal
+        diggittale ("we", "us", "our") respects your privacy. This policy explains what personal
         information we collect, why we collect it, how we use it, and the choices you have.
       </p>
       <h2>Information we collect</h2>
