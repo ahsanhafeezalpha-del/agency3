@@ -3,7 +3,7 @@ import { Hero } from "@/components/sections/Hero";
 import { LogoMarquee } from "@/components/ui/LogoMarquee";
 import { Services } from "@/components/sections/Services";
 import { StatsBand } from "@/components/sections/StatsBand";
-import { FeaturedWork } from "@/components/sections/FeaturedWork";
+import { FeaturedProjects } from "@/components/sections/FeaturedProjects";
 import { Process } from "@/components/sections/Process";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { CtaBanner } from "@/components/sections/CtaBanner";
@@ -26,8 +26,8 @@ export default function HomePage() {
       <Services />
       {/* 4. Stats band */}
       <StatsBand />
-      {/* 5. Featured work / case studies */}
-      <FeaturedWork />
+      {/* 5. Projects */}
+      <FeaturedProjects />
       {/* 6. Process */}
       <Process />
       {/* 7. Testimonials */}
