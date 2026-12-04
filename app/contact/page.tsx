@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Start a project with diggitale. Tell us about your goals — we reply within one business day with a clear plan, honest timeline and no obligation.",
+    "Start a project with digiitale. Tell us about your goals — we reply within one business day with a clear plan, honest timeline and no obligation.",
   alternates: { canonical: "/contact" },
 };
 

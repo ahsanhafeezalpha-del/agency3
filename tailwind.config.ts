@@ -1,7 +1,7 @@
 import type { Config } from "tailwindcss";
 
 /**
- * diggitale design tokens.
+ * digiitale design tokens.
  *
  * Colors map to CSS variables defined in `app/globals.css` so light/dark
  * theming works at runtime without rebuilding utility classes. Core brand

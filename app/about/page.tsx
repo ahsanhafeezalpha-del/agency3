@@ -14,7 +14,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "diggitale is a premium digital agency blending design craft and production-grade engineering. We build brands and digital products that earn trust and measurable results.",
+    "digiitale is a premium digital agency blending design craft and production-grade engineering. We build brands and digital products that earn trust and measurable results.",
   alternates: { canonical: "/about" },
 };
 

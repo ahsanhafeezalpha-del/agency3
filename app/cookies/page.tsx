@@ -3,7 +3,7 @@ import { LegalPage } from "@/components/layout/LegalPage";
 
 export const metadata: Metadata = {
   title: "Cookie Policy",
-  description: "How diggitale uses cookies and similar technologies.",
+  description: "How digiitale uses cookies and similar technologies.",
   alternates: { canonical: "/cookies" },
 };
 
@@ -11,7 +11,7 @@ export default function CookiesPage() {
   return (
     <LegalPage title="Cookie Policy" updated="December 4, 2026">
       <p>
-        This policy explains how diggitale uses cookies and similar technologies on our website.
+        This policy explains how digiitale uses cookies and similar technologies on our website.
       </p>
       <h2>What are cookies?</h2>
       <p>

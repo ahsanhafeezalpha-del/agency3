@@ -67,13 +67,10 @@ export function Navbar() {
           aria-label={`${siteConfig.name} — home`}
         >
           <span className="bg-brand-gradient flex h-8 w-8 items-center justify-center rounded-lg shadow-card" aria-hidden="true">
-            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none">
-              <path d="M5 18 L12 5 L19 18" stroke="white" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
-              <path d="M8.5 14.5 H15.5" stroke="white" strokeWidth="2.4" strokeLinecap="round" />
-            </svg>
+            <span className="font-display text-base font-extrabold leading-none text-white">d</span>
           </span>
           <span className="font-display text-lg font-bold tracking-tight text-text-primary">
-            diggitale
+            digiitale
           </span>
         </Link>
 

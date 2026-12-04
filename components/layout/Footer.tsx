@@ -54,7 +54,7 @@ export function Footer() {
                 </svg>
               </span>
               <span className="font-display text-lg font-bold tracking-tight text-text-primary">
-                diggitale
+                digiitale
               </span>
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-text-secondary">{siteConfig.tagline}.</p>
