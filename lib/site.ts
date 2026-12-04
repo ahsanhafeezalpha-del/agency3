@@ -9,8 +9,8 @@ export const siteConfig = {
   description:
     "diggitale is a premium digital agency. We design and engineer high-performance websites, brands and growth systems for ambitious companies — built to earn trust, convert demand and scale.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://diggitale.example",
-  email: "hello@diggitale.example",
-  phone: "+1 (415) 555-0148",
+  email: "info@digggitale.com",
+  phone: "+92 307-2793796",
   address: {
     street: "350 Mission Street, Suite 900",
     city: "San Francisco",
